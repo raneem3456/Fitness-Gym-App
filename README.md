@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gym App - Flutter
 
 Flutter application for gym management with backend API integration.
@@ -52,3 +53,7 @@ For physical device, use your computer's IP address: `http://YOUR_IP:3000`
 - Workout plans
 - Nutrition tips
 - User profile management
+=======
+# Fitness-Gym-App
+A modern Fitness &amp; Gym mobile application built with Flutter, featuring workout tracking and a user-friendly UI/UX design.
+>>>>>>> 8891e508115acc10fac038fbe6d9cce21e7533a0
